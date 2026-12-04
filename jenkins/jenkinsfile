@@ -13,12 +13,17 @@ pipeline {
                 
             }
         }
-         stage('build') {
+         stage('Build') {
             steps {
                 
             }
         }
-         stage('test') {
+         stage('Test') {
+            steps {
+                
+            }
+        }
+         stage('Deploy') {
             steps {
                 
             }
