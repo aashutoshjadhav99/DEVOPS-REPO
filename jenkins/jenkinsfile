@@ -10,22 +10,22 @@ pipeline {
     stages {
         stage('Pull') {
             steps {
-                
+                echo 'Hello World'
             }
         }
          stage('Build') {
             steps {
-                
+                echo 'Hello me'
             }
         }
          stage('Test') {
             steps {
-                
+                echo 'Hello aj'
             }
         }
          stage('Deploy') {
             steps {
-                
+                echo 'Hello hi'
             }
         }
     }
