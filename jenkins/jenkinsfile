@@ -1,0 +1,27 @@
+// four stages of jenkins 
+// 1.pull
+//2. build
+// 3. test
+// 4. deploy
+
+
+pipeline {
+    agent any
+    stages {
+        stage('Pull') {
+            steps {
+                
+            }
+        }
+         stage('build') {
+            steps {
+                
+            }
+        }
+         stage('test') {
+            steps {
+                
+            }
+        }
+    }
+}

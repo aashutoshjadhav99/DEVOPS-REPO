@@ -1,0 +1,7 @@
+groovygrails pipeline 
+
+declerative pipelines
+(easy to write )
+
+scripted pipeline
+
